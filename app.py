@@ -13,4 +13,6 @@ def add():
 @app.route('/view')
 def view():
     return str(students)
-app.run
+
+if __name__ == '__main__':
+    app.run(debug=True)
